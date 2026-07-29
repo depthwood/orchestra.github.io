@@ -1,0 +1,23 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#bg)"/>
+  <path d="M32 14C42.4934 14 51 22.5066 51 33C51 43.4934 42.4934 52 32 52C21.5066 52 13 43.4934 13 33C13 22.5066 21.5066 14 32 14Z" fill="url(#ring)" fill-opacity="0.2"/>
+  <path d="M32 18.5C40.0081 18.5 46.5 24.9919 46.5 33C46.5 41.0081 40.0081 47.5 32 47.5C23.9919 47.5 17.5 41.0081 17.5 33C17.5 24.9919 23.9919 18.5 32 18.5Z" stroke="white" stroke-width="5" stroke-linecap="round" stroke-dasharray="68 24"/>
+  <path d="M22 34.5L32 25L42 34.5L32 42L22 34.5Z" fill="#061318" fill-opacity="0.32"/>
+  <path d="M32 25L42 34.5L32 42L22 34.5L32 25Z" stroke="white" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="32" cy="25" r="3.2" fill="#CFFAFE"/>
+  <circle cx="42" cy="34.5" r="3.2" fill="#CFFAFE"/>
+  <circle cx="32" cy="42" r="3.2" fill="#CFFAFE"/>
+  <circle cx="22" cy="34.5" r="3.2" fill="#CFFAFE"/>
+  <path d="M45.5 17.5L51 12" stroke="#A7F3D0" stroke-width="4" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="bg" x1="10" y1="9" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB"/>
+      <stop offset="0.54" stop-color="#0EA5E9"/>
+      <stop offset="1" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="13" y1="14" x2="51" y2="52" gradientUnits="userSpaceOnUse">
+      <stop stop-color="white"/>
+      <stop offset="1" stop-color="#CFFAFE"/>
+    </linearGradient>
+  </defs>
+</svg>
