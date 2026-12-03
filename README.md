@@ -18,3 +18,7 @@ python -m http.server 4173
 ```
 
 然后访问 `http://localhost:4173`。
+
+## 同步宣传页
+
+在相邻的 Orchestra 项目中安装 web 依赖后，运行 `node sync-landing.mjs`，即可从 LandingView.vue 重新生成本站的 JS、CSS 和 Logo。也可传入 Orchestra 的 web 目录作为第一个参数。
